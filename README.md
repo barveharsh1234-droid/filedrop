@@ -35,7 +35,7 @@
 ### macOS / Linux
 
 ```bash
-git clone https://github.com/yourname/filedrop.git
+git clone https://github.com/barveharsh1234-droid/filedrop
 cd filedrop
 cp .env.example .env        # edit with your secrets
 npm install
@@ -45,7 +45,7 @@ npm start
 ### Windows (PowerShell)
 
 ```powershell
-git clone https://github.com/yourname/filedrop.git
+git clone https://github.com/barveharsh1234-droid/filedrop
 cd filedrop
 copy .env.example .env      # edit with your secrets
 npm install
