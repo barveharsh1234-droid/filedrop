@@ -6,11 +6,7 @@
 
 ---
 
-## Screenshots
 
-> *(Place screenshots of the dashboard, upload flow, and share page here.)*
-
----
 
 ## Features
 
